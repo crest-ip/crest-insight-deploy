@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "revision": "ncp-2026-11-26.1",
+  "items": [
+    {
+      "id": "ncp:betalningarnas-beslut",
+      "type": "series",
+      "title": "Betalningarnas beslut",
+      "summary": "Tre perspektiv på de avtal, ansvar och beroenden som avgör bankens handlingsutrymme när betalningsinfrastrukturen förändras.",
+      "language": "sv",
+      "publisher": {
+        "id": "ncp",
+        "name": "Insource & aRway"
+      },
+      "author": "Patrik Hallén",
+      "published_at": "2026-10-26",
+      "canonical_url": "https://nordicconsultingpartners.se/sv/insights/betalningarnas-beslut/"
+    },
+    {
+      "id": "ncp:besluten-som-fattas-fore-betalningsprojektet",
+      "type": "article",
+      "title": "Besluten som fattas före betalningsprojektet",
+      "summary": "Den viktiga frågan för en bankledning är inte bara när nästa infrastrukturförändring kommer, utan vilka val som redan nu begränsar möjligheterna att möta den.",
+      "language": "sv",
+      "publisher": {
+        "id": "ncp",
+        "name": "Insource & aRway"
+      },
+      "author": "Patrik Hallén",
+      "published_at": "2026-10-26",
+      "canonical_url": "https://nordicconsultingpartners.se/sv/insights/besluten-som-fattas-fore-betalningsprojektet/",
+      "series": {
+        "id": "ncp:betalningarnas-beslut",
+        "position": 1
+      }
+    },
+    {
+      "id": "ncp:betalningen-ar-snabbare-an-beslutet",
+      "type": "article",
+      "title": "Betalningen är snabbare än beslutet",
+      "summary": "Snabbare betalningar är inte bara en fråga om tempo. De flyttar tidpunkten då likviditet, kontroll och beslut måste finnas på plats.",
+      "language": "sv",
+      "publisher": {
+        "id": "ncp",
+        "name": "Insource & aRway"
+      },
+      "author": "Patrik Hallén",
+      "published_at": "2026-10-26",
+      "canonical_url": "https://nordicconsultingpartners.se/sv/insights/betalningen-ar-snabbare-an-beslutet/",
+      "series": {
+        "id": "ncp:betalningarnas-beslut",
+        "position": 2
+      }
+    },
+    {
+      "id": "ncp:kontrollen-avgors-av-hela-betalningskedjan",
+      "type": "article",
+      "title": "Kontrollen avgörs av hela betalningskedjan",
+      "summary": "Direkt deltagande ger inte automatiskt självständighet. Indirekt deltagande innebär inte automatiskt brist på kontroll. Det avgörande är vilka beroenden banken förstår och kan styra.",
+      "language": "sv",
+      "publisher": {
+        "id": "ncp",
+        "name": "Insource & aRway"
+      },
+      "author": "Patrik Hallén",
+      "published_at": "2026-10-26",
+      "canonical_url": "https://nordicconsultingpartners.se/sv/insights/kontrollen-avgors-av-hela-betalningskedjan/",
+      "series": {
+        "id": "ncp:betalningarnas-beslut",
+        "position": 3
+      }
+    }
+  ],
+  "homepage": {
+    "sv": [
+      "ncp:betalningarnas-beslut"
+    ],
+    "en": []
+  }
+}
