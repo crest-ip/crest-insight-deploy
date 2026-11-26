@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "ncp-2026-11-26.1",
+  "revision": "ncp-2026-11-26.2",
   "items": [
     {
       "id": "ncp:betalningarnas-beslut",
@@ -68,6 +68,142 @@
       "series": {
         "id": "ncp:betalningarnas-beslut",
         "position": 3
+      }
+    },
+    {
+      "id": "eb:EB_01",
+      "type": "series",
+      "title": "När ekonomi rättar samma underlag igen",
+      "summary": "Fem artiklar om att hitta orsaken till återkommande rättningar.",
+      "language": "sv",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/sv/series/nar-ekonomin-rattar-samma-underlag-igen/"
+    },
+    {
+      "id": "eb:EB_01_A",
+      "type": "article",
+      "title": "Rättningen sker i ekonomin. Problemet kan börja tidigare.",
+      "summary": "En återkommande rättning kan avslöja en tidigare oklarhet i arbetet eller informationen.",
+      "language": "sv",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/sv/insights/rattningen-sker-i-ekonomin-problemet-kan-borja-tidigare/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 1
+      }
+    },
+    {
+      "id": "eb:EB_01_C",
+      "type": "article",
+      "title": "Följ siffran bakåt",
+      "summary": "Följ en ifrågasatt siffra genom definition, händelse, källa, överlämning och kontroll.",
+      "language": "sv",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/sv/insights/folj-siffran-bakat/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 3
+      }
+    },
+    {
+      "id": "eb:EB_01_D",
+      "type": "article",
+      "title": "Varorna har kommit. Varför måste ekonomi ändå jaga besked?",
+      "summary": "Ett fakturaexempel visar hur verksamhet och ekonomi kan hitta ett saknat mottagningsunderlag.",
+      "language": "sv",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/sv/insights/varorna-har-kommit-varfor-maste-ekonomi-anda-jaga-besked/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 4
+      }
+    },
+    {
+      "id": "eb:EB_01",
+      "type": "series",
+      "title": "When finance corrects the same information again",
+      "summary": "Five articles on investigating the causes of recurring corrections.",
+      "language": "en",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/en/series/when-finance-corrects-the-same-input-again/"
+    },
+    {
+      "id": "eb:EB_01_A",
+      "type": "article",
+      "title": "Finance makes the correction. The problem may start earlier.",
+      "summary": "A recurring month-end correction can reveal an earlier ambiguity in the work or information.",
+      "language": "en",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/en/insights/correction-happens-in-finance-problem-may-start-earlier/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 1
+      }
+    },
+    {
+      "id": "eb:EB_01_C",
+      "type": "article",
+      "title": "Trace the number back",
+      "summary": "Follow a disputed figure through its definition, event, source, handover and control.",
+      "language": "en",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/en/insights/follow-the-number-backwards/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 3
+      }
+    },
+    {
+      "id": "eb:EB_01_D",
+      "type": "article",
+      "title": "The goods have arrived. Why does Finance still need to chase answers?",
+      "summary": "A hypothetical invoice case shows how Finance and operations can locate missing goods-receipt evidence.",
+      "language": "en",
+      "publisher": {
+        "id": "eb",
+        "name": "Enterprise Blueprint"
+      },
+      "author": "Enterprise Blueprint",
+      "published_at": "2026-10-23",
+      "canonical_url": "https://enterpriseblueprint.se/en/insights/goods-have-arrived-why-does-finance-still-need-to-chase-answers/",
+      "series": {
+        "id": "eb:EB_01",
+        "position": 4
       }
     }
   ],
