@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" aria-hidden="true">
+<defs><pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="#263e35" opacity=".14"/></pattern></defs>
+<rect width="1200" height="630" fill="#f3ede1"/><rect width="1200" height="630" fill="url(#paper)"/><rect x="95" y="69" width="1010" height="492" rx="8" fill="none" stroke="#263e35" stroke-opacity=".23"/>
+<path d="M95 110V69h41m928 0h41v41m0 410v41h-41m-928 0H95v-41" fill="none" stroke="#927f65" stroke-width="2"/>
+<circle cx="600" cy="318" r="168" fill="#d9e1d3"/><path d="M280 434h635M280 434V172" fill="none" stroke="#263e35" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M284 239c82 1 124 11 199 40s147 49 248 61" fill="none" stroke="#263e35" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M731 340c61 9 111 36 173 45" fill="none" stroke="#a55340" stroke-width="9" stroke-dasharray="13 16" stroke-linecap="round"/><path d="M731 340v96" fill="none" stroke="#728776" stroke-width="5" stroke-dasharray="8 12"/><circle cx="731" cy="340" r="25" fill="#a55340" stroke="#f3ede1" stroke-width="7"/>
+</svg>
